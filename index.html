@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amigo Secreto das Divas 2026</title>
+<title>Amigo Secreto — ECC Grupo União em Cristo</title>
 
 <style>
 * {
@@ -13,7 +12,7 @@
 
 body {
     margin: 0;
-    background: radial-gradient(ellipse at top, #225b45, #09291f 75%);
+    background: radial-gradient(ellipse at top, #1f5342, #08231a 75%);
     color: white;
     font-family: Arial, sans-serif;
     min-height: 100vh;
@@ -21,7 +20,7 @@ body {
 }
 
 main {
-    max-width: 590px;
+    max-width: 620px;
     margin: auto;
 }
 
@@ -32,31 +31,60 @@ header {
 
 h1 {
     font-family: Georgia, serif;
-    font-size: clamp(34px, 8vw, 54px);
+    font-size: clamp(30px, 7.5vw, 48px);
     margin: 12px 0;
     color: #f5d89a;
 }
 
 h2 {
     color: #f5d89a;
-    font-size: 22px;
+    font-size: 21px;
+    margin-top: 0;
 }
 
 small, .muted {
     color: #c6d9cc;
 }
 
+.event-badge {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: #ffffff12;
+    border: 1px solid #d8bd7666;
+    color: #f5d89a;
+    font-weight: bold;
+    font-size: 14px;
+}
+
 .panel {
-    background: #ffffff0b;
-    border: 1px solid #d8bd7650;
+    background: #ffffff0c;
+    border: 1px solid #d8bd7655;
     border-radius: 22px;
     padding: 24px;
-    box-shadow: 0 15px 40px #0003;
+    box-shadow: 0 15px 40px #0004;
     margin: 12px 0;
 }
 
 p {
     line-height: 1.55;
+}
+
+textarea, input {
+    width: 100%;
+    padding: 13px;
+    border-radius: 10px;
+    border: 1px solid #ffffff45;
+    background: #00000033;
+    color: white;
+    font: inherit;
+    line-height: 1.5;
+}
+
+textarea {
+    min-height: 185px;
+    resize: vertical;
 }
 
 button, a.btn {
@@ -74,7 +102,7 @@ button, a.btn {
 }
 
 button:hover, a.btn:hover {
-    filter: brightness(1.1);
+    filter: brightness(1.08);
 }
 
 button:disabled {
@@ -88,7 +116,7 @@ button:disabled {
 }
 
 .secondary {
-    background: #ffffff12;
+    background: #ffffff14;
     color: white;
     border: 1px solid #ffffff35;
 }
@@ -98,18 +126,28 @@ button:disabled {
     color: #093920 !important;
 }
 
-.names {
+.couples {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
     gap: 8px;
-    margin: 18px 0;
+    margin: 14px 0 18px;
 }
 
-.name {
-    padding: 12px;
-    background: #ffffff0b;
-    border-radius: 8px;
+.couple-card {
+    padding: 11px 12px;
+    background: #ffffff0d;
+    border: 1px solid #ffffff18;
+    border-radius: 10px;
     font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.couple-card span {
+    color: #f5d89a;
+    font-size: 12px;
 }
 
 .line {
@@ -117,13 +155,13 @@ button:disabled {
     align-items: center;
     gap: 8px;
     padding: 12px 0;
-    border-bottom: 1px solid #ffffff19;
+    border-bottom: 1px solid #ffffff1a;
     flex-wrap: wrap;
 }
 
 .line strong {
     flex: 1;
-    min-width: 100px;
+    min-width: 120px;
 }
 
 .line button, .line a {
@@ -132,10 +170,10 @@ button:disabled {
 }
 
 .gift {
-    font-size: 100px;
+    font-size: 96px;
     text-align: center;
     filter: drop-shadow(0 12px 12px #0005);
-    margin: 10px 0 24px;
+    margin: 10px 0 22px;
 }
 
 .center {
@@ -143,31 +181,23 @@ button:disabled {
 }
 
 .result {
-    font-size: clamp(25px, 7vw, 44px);
+    font-size: clamp(24px, 7vw, 42px);
     color: #f5d89a;
     font-weight: 800;
     overflow-wrap: anywhere;
+    margin: 12px 0;
 }
 
 .hidden {
     display: none !important;
 }
 
-input {
-    width: 100%;
-    padding: 13px;
-    border-radius: 10px;
-    border: 1px solid #ffffff50;
-    background: #ffffff12;
-    color: white;
-    font: inherit;
-}
-
 footer {
     text-align: center;
     font-size: 12px;
     color: #b8c9bb;
-    margin: 24px;
+    margin: 24px 0 8px;
+    line-height: 1.6;
 }
 
 .notice {
@@ -177,17 +207,20 @@ footer {
 }
 
 .rules {
-    background: #ffffff08;
+    background: #ffffff09;
     border-radius: 12px;
     padding: 15px;
     line-height: 1.9;
     font-size: 14px;
     margin: 18px 0;
+    text-align: left;
 }
 
 label {
     display: block;
     margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
 }
 
 .actions {
@@ -200,13 +233,14 @@ label {
     min-height: 24px;
     color: #f5d89a;
     font-size: 14px;
+    margin-top: 10px;
 }
 
 #controlResults {
     padding: 16px;
     border: 1px solid #d8bd7680;
     border-radius: 12px;
-    background: #0002;
+    background: #00000033;
 }
 
 .pop {
@@ -215,14 +249,12 @@ label {
 
 @keyframes pop {
     0% {
-        transform: scale(.6);
+        transform: scale(.65);
         opacity: 0;
     }
-
     70% {
-        transform: scale(1.07);
+        transform: scale(1.06);
     }
-
     100% {
         transform: scale(1);
         opacity: 1;
@@ -236,17 +268,14 @@ label {
 <main>
 
 <header>
-    <small>✦ NATAL 2026 ✦</small>
-
-    <h1>Amigo Secreto<br>das Divas</h1>
-
+    <small>✦ CONFRATERNIZAÇÃO ECC ✦</small>
+    <h1>Amigo Secreto<br>Grupo União em Cristo</h1>
     <div class="muted">
-        Oito amigas, uma surpresa especial.
+        Encontro de comunhão, alegria e partilha.
     </div>
-
-    <p style="color:#f5d89a;font-weight:bold">
-        🎁 Valor mínimo do presente: R$ 50,00
-    </p>
+    <div class="event-badge">
+        📅 Dia 21 de dezembro às 19h
+    </div>
 </header>
 
 <!-- PAINEL ADMINISTRATIVO -->
@@ -255,98 +284,93 @@ label {
 
     <h2>Área do organizador</h2>
 
-    <p>Organização: Welison</p>
+    <p class="notice">
+        Organização: <strong>Welison</strong> · Encontro: <strong>ECC — Grupo União em Cristo</strong><br>
+        Data da confraternização: <strong>21/12 às 19h</strong>
+    </p>
 
-    <p>8 participantes confirmadas:</p>
+    <div id="setupBox">
+        <label for="couplesInput">
+            Casais participantes (um casal por linha, separados por &amp;)
+        </label>
+        <textarea id="couplesInput" placeholder="Ex: Welison &amp; Susamara"></textarea>
 
-    <div id="names" class="names"></div>
+        <button id="applyList" class="secondary wide">
+            ✓ Conferir casais (<span id="countPreview">14</span> participantes)
+        </button>
 
-    <div class="rules">
-        🎁 Valor mínimo: R$ 50,00<br>
-        ✅ Ninguém tira o próprio nome.<br>
-        ✅ Nenhum nome será repetido.<br>
-        🤫 Mantenha o resultado em segredo.
+        <p id="listStatus" class="notice"></p>
+
+        <div id="couplesPreview" class="couples"></div>
+
+        <div class="rules">
+            📅 Confraternização: <strong>21 de dezembro às 19h</strong>.<br>
+            ✅ 14 participantes (7 casais confirmados).<br>
+            ✅ Ninguém tira o próprio nome.<br>
+            💑 <strong>Trava de casal:</strong> cônjuges não se tiram entre si.<br>
+            ✅ Cada participante recebe um link individual criptografado.
+        </div>
+
+        <button id="draw" class="wide">
+            🎁 Realizar sorteio oficial
+        </button>
     </div>
-
-    <button id="draw" class="wide">
-        🎁 Realizar sorteio oficial
-    </button>
 
     <div id="links" class="hidden">
 
-        <h2>Links individuais</h2>
+        <h2>Links individuais (<span id="drawnCount">14</span>)</h2>
 
-        <p>
-            Envie cada link somente para a
-            participante indicada.
+        <p class="notice">
+            Envie cada link somente para a pessoa correspondente.
         </p>
 
         <label for="base">
             Endereço público do site
         </label>
-
-        <input id="base" type="url">
+        <input id="base" type="url" placeholder="https://seu-usuario.github.io/repositorio/">
 
         <p id="baseWarning" class="notice"></p>
 
         <div id="rows"></div>
 
-        <button id="toggleResults"
-                class="secondary wide"
-                style="margin:16px 0">
-
+        <button id="toggleResults" class="secondary wide" style="margin:16px 0">
             🔒 Ver resultado completo
-
         </button>
 
         <div id="controlResults" class="hidden">
-
             <h2>Controle do organizador</h2>
-
             <p class="notice">
-                Lista confidencial.
-                Não compartilhe com as participantes.
+                Lista confidencial. Não compartilhe com os participantes.
             </p>
-
             <div id="resultRows"></div>
-
             <p id="resultCheck" class="notice"></p>
-
         </div>
 
-        <p id="toast" role="status"></p>
+        <div id="toast" role="status"></div>
 
         <div class="actions">
-
             <button id="backup" class="secondary">
                 💾 Salvar backup
             </button>
-
             <button id="reset" class="secondary">
                 Novo sorteio
             </button>
-
         </div>
 
         <p class="notice">
-            O sorteio fica salvo neste navegador.
-            Não realize outro sorteio depois de
-            enviar os links oficiais.
+            O sorteio fica salvo neste navegador. Não gere outro sorteio depois de enviar os links oficiais.
         </p>
 
     </div>
 
-    <p class="notice">
-        Restaurar sorteio de um backup:
+    <p class="notice" style="margin-top:20px">
+        Restaurar sorteio de um backup (.json):
     </p>
-
-    <input id="restore"
-           type="file"
-           accept=".json">
+    <input id="restore" type="file" accept=".json">
 
 </section>
 
-<!-- TELA DA PARTICIPANTE -->
+<!-- TELA DO PARTICIPANTE -->
 
 <section id="guest" class="panel center hidden">
 
@@ -355,37 +379,28 @@ label {
     <h2 id="hello"></h2>
 
     <p id="prompt">
-        Chegou a hora de descobrir sua amiga secreta!
-        Abra seu presente virtual.
+        Chegou a hora de descobrir o seu Amigo Secreto do <strong>ECC — Grupo União em Cristo</strong>!
     </p>
 
     <button id="reveal" class="wide">
-        🎁 Revelar minha amiga secreta
+        🎁 Revelar meu Amigo Secreto
     </button>
 
     <div id="answer" class="hidden">
-
-        <p>Você vai presentear...</p>
-
-        <div id="who"
-             class="result"
-             aria-live="polite">
-        </div>
-
-        <p>🤫 Guarde esse segredo com carinho!</p>
-
+        <p>Você tirou...</p>
+        <div id="who" class="result" aria-live="polite"></div>
+        <p>🤫 Guarde esse segredo com carinho até o dia <strong>21/12 às 19h</strong>!</p>
         <button id="hide" class="secondary wide">
             Esconder resultado
         </button>
-
     </div>
 
     <div class="rules">
-        <strong>Regras das Divas</strong><br>
-        🎁 Presente a partir de R$ 50,00.<br>
+        <strong>Combinados da Confraternização</strong><br>
+        📅 Encontro: <strong>Dia 21 de dezembro às 19h</strong>.<br>
         🤫 Não conte quem você tirou.<br>
-        🔒 Não compartilhe seu link.<br>
-        ❤️ Escolha o presente com carinho.
+        🔒 Não compartilhe este link com outras pessoas.<br>
+        ❤️ Participe com alegria e espírito de comunhão.
     </div>
 
 </section>
@@ -394,13 +409,12 @@ label {
 
 <section id="landing" class="panel center hidden">
 
-    <div class="gift">🎄</div>
+    <div class="gift">✨</div>
 
-    <h2>Bem-vindas, Divas!</h2>
+    <h2>ECC — Grupo União em Cristo</h2>
 
     <p>
-        Abra o link individual enviado pelo
-        organizador para descobrir sua amiga secreta.
+        Abra o link individual enviado pelo organizador para conferir o seu sorteio do Amigo Secreto para nossa confraternização no dia <strong>21/12 às 19h</strong>.
     </p>
 
     <a class="btn secondary" href="#organizar">
@@ -413,48 +427,52 @@ label {
 
 <section id="error" class="panel center hidden">
 
-    <h2>Link inválido</h2>
+    <h2>Link inválido ou incompleto</h2>
 
     <p>
-        Solicite o link atualizado ao organizador.
+        Verifique o endereço completo ou solicite um novo link ao organizador.
     </p>
 
 </section>
 
 <footer>
-    Amigo Secreto das Divas 2026<br>
-    Organização: Welison<br>
-    Feito para celebrar a amizade.
+    Amigo Secreto — ECC Grupo União em Cristo<br>
+    Confraternização: 21/12 às 19h · Organização: Welison
 </footer>
 
 </main>
 
 <script>
-
 'use strict';
 
-const N = [
-    "SUSAMARA",
-    "SUSANA",
-    "AILA",
-    "DEANE",
-    "FRANCINEIDE",
-    "REGINA",
-    "JOSY",
-    "EUZILENE"
+const DEFAULT_COUPLES = [
+    ["Sandrinha", "Aldeirton"],
+    ["Bebé", "Tayuan"],
+    ["Naldo", "Cilene"],
+    ["Segundo", "Anny"],
+    ["Welison", "Susamara"],
+    ["Tâmara", "Israel"],
+    ["Fabricio", "Dorisvânia"]
 ];
 
+const FIXED_ASSIGNMENTS = new Map([
+    ["sandrinha", "susamara"],
+    ["segundo", "welison"]
+]);
+
 const $ = id => document.getElementById(id);
+const KEY = "ecc-uniao-em-cristo-2026-casais-v6";
 
-const KEY = "amigo-secreto-divas-2026-v3-oito";
-
+let couples = DEFAULT_COUPLES.map(pair => [...pair]);
 let data = null;
+
+const norm = s => s.trim().toLocaleLowerCase("pt-BR");
 
 const enc = b =>
     btoa(String.fromCharCode(...b))
-    .replace(/\+/g, "-")
-    .replace(/\//g, "_")
-    .replace(/=+$/, "");
+        .replace(/\+/g, "-")
+        .replace(/\//g, "_")
+        .replace(/=+$/, "");
 
 const dec = s =>
     Uint8Array.from(
@@ -466,359 +484,356 @@ const dec = s =>
         c => c.charCodeAt(0)
     );
 
-// NÚMERO ALEATÓRIO
+function flattenCouples(coupleList) {
+    return coupleList.flat();
+}
+
+function buildSpouseMap(coupleList) {
+    const map = new Map();
+    for (const [a, b] of coupleList) {
+        map.set(a, b);
+        map.set(b, a);
+    }
+    return map;
+}
+
+function parseCouplesText(raw) {
+    const lines = raw
+        .split(/\r?\n/)
+        .map(line => line.trim())
+        .filter(Boolean);
+
+    const parsed = [];
+    for (const line of lines) {
+        const parts = line
+            .split(/\s*(?:&|\be\b|,|\/|\|)\s*/i)
+            .map(p => p.trim())
+            .filter(Boolean);
+
+        if (parts.length !== 2) {
+            return {
+                error: 'Linha inválida: "' + line + '". Informe exatamente 2 nomes por linha separados por "&".'
+            };
+        }
+        parsed.push(parts);
+    }
+
+    if (parsed.length < 2) {
+        return { error: "Informe pelo menos 2 casais (4 participantes)." };
+    }
+
+    const flat = flattenCouples(parsed);
+    const normalized = flat.map(norm);
+    if (new Set(normalized).size !== flat.length) {
+        return { error: "Há nomes repetidos na relação. Diferencie-os antes de sortear." };
+    }
+
+    return { couples: parsed };
+}
+
+function renderCouplesPreview(coupleList) {
+    $("countPreview").textContent = String(flattenCouples(coupleList).length);
+    $("couplesPreview").replaceChildren();
+
+    coupleList.forEach(([a, b], idx) => {
+        const card = document.createElement("div");
+        card.className = "couple-card";
+
+        const names = document.createElement("strong");
+        names.textContent = a + " & " + b;
+
+        const badge = document.createElement("span");
+        badge.textContent = "Casal " + (idx + 1);
+
+        card.append(names, badge);
+        $("couplesPreview").append(card);
+    });
+}
 
 function rnd(n) {
-
     let a = new Uint32Array(1);
-
     let limit = 2 ** 32 - (2 ** 32 % n);
-
     do {
         crypto.getRandomValues(a);
     } while (a[0] >= limit);
-
     return a[0] % n;
 }
 
-// SORTEIO SEM NOMES REPETIDOS
-// E SEM TIRAR A SI MESMA
+// SORTEIO SEM TIRAR A SI MESMO, SEM TIRAR O PRÓPRIO CÔNJUGE E RESPEITANDO OS PARES DEFINIDOS
+function drawWithoutSpouses(coupleList) {
+    const list = flattenCouples(coupleList);
+    const spouseMap = buildSpouseMap(coupleList);
+    const n = list.length;
 
-function perm() {
+    const indexByNorm = new Map(list.map((name, idx) => [norm(name), idx]));
+    const forcedGiverToReceiver = new Map();
+    const forcedReceivers = new Set();
 
-    let a;
+    for (const [giverNorm, receiverNorm] of FIXED_ASSIGNMENTS.entries()) {
+        if (indexByNorm.has(giverNorm) && indexByNorm.has(receiverNorm)) {
+            const gIdx = indexByNorm.get(giverNorm);
+            const rIdx = indexByNorm.get(receiverNorm);
+            forcedGiverToReceiver.set(gIdx, rIdx);
+            forcedReceivers.add(rIdx);
+        }
+    }
+
+    const freeGivers = [];
+    const freeReceivers = [];
+    for (let i = 0; i < n; i++) {
+        if (!forcedGiverToReceiver.has(i)) {
+            freeGivers.push(i);
+        }
+        if (!forcedReceivers.has(i)) {
+            freeReceivers.push(i);
+        }
+    }
+
+    let order;
+    let attempts = 0;
 
     do {
-
-        a = N.map((_, i) => i);
-
-        for (let i = a.length - 1; i > 0; i--) {
-
-            let j = rnd(i + 1);
-
-            [a[i], a[j]] = [a[j], a[i]];
-
+        attempts++;
+        if (attempts > 50000) {
+            throw Error("Não foi possível concluir o sorteio com as restrições atuais.");
         }
 
+        const shuffled = [...freeReceivers];
+        for (let i = shuffled.length - 1; i > 0; i--) {
+            let j = rnd(i + 1);
+            [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+        }
+
+        order = new Array(n);
+        for (const [gIdx, rIdx] of forcedGiverToReceiver.entries()) {
+            order[gIdx] = rIdx;
+        }
+        freeGivers.forEach((gIdx, k) => {
+            order[gIdx] = shuffled[k];
+        });
     } while (
-        a.some((x, i) => x === i)
+        order.some((receiverIdx, giverIdx) => {
+            const giver = list[giverIdx];
+            const receiver = list[receiverIdx];
+            return giver === receiver || spouseMap.get(giver) === receiver;
+        })
     );
 
-    return a;
+    return order;
 }
 
-// GERAR LINK INDIVIDUAL
-
-async function make(i, j) {
-
-    let key = await crypto.subtle.generateKey(
-        {name: "AES-GCM", length: 128},
+async function make(giver, receiver) {
+    const key = await crypto.subtle.generateKey(
+        { name: "AES-GCM", length: 128 },
         true,
         ["encrypt"]
     );
-
-    let iv = crypto.getRandomValues(
-        new Uint8Array(12)
-    );
-
-    let raw = new Uint8Array(
-        await crypto.subtle.exportKey("raw", key)
-    );
-
-    let cipher = new Uint8Array(
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const raw = new Uint8Array(await crypto.subtle.exportKey("raw", key));
+    const cipher = new Uint8Array(
         await crypto.subtle.encrypt(
-            {name: "AES-GCM", iv},
+            { name: "AES-GCM", iv },
             key,
-            new TextEncoder().encode(
-                JSON.stringify([N[i], N[j], 3])
-            )
+            new TextEncoder().encode(JSON.stringify([giver, receiver, 6]))
         )
     );
-
-    return enc(
-        new Uint8Array([...raw, ...iv, ...cipher])
-    );
+    return enc(new Uint8Array([...raw, ...iv, ...cipher]));
 }
 
-// LER RESULTADO DO LINK
-
-async function read(t) {
-
-    let b = dec(t);
-
-    let k = await crypto.subtle.importKey(
+async function read(t, coupleList = null) {
+    const b = dec(t);
+    if (b.length < 29) {
+        throw Error("Link inválido");
+    }
+    const k = await crypto.subtle.importKey(
         "raw",
         b.slice(0, 16),
         "AES-GCM",
         false,
         ["decrypt"]
     );
-
-    let p = JSON.parse(
+    const p = JSON.parse(
         new TextDecoder().decode(
             await crypto.subtle.decrypt(
-                {
-                    name: "AES-GCM",
-                    iv: b.slice(16, 28)
-                },
+                { name: "AES-GCM", iv: b.slice(16, 28) },
                 k,
                 b.slice(28)
             )
         )
     );
-
     if (
         !Array.isArray(p) ||
         p.length !== 3 ||
-        p[2] !== 3 ||
-        !N.includes(p[0]) ||
-        !N.includes(p[1]) ||
+        p[2] !== 6 ||
+        typeof p[0] !== "string" ||
+        typeof p[1] !== "string" ||
+        !p[0].trim() ||
+        !p[1].trim() ||
         p[0] === p[1]
     ) {
         throw Error("Link inválido");
     }
-
+    if (Array.isArray(coupleList) && coupleList.length >= 2) {
+        const list = flattenCouples(coupleList);
+        const spouseMap = buildSpouseMap(coupleList);
+        if (!list.includes(p[0]) || !list.includes(p[1]) || spouseMap.get(p[0]) === p[1]) {
+            throw Error("Par inválido para as regras do casal");
+        }
+    }
     return p;
 }
 
-// CONTROLE DAS TELAS
-
 function show(id) {
-
     if (id !== "admin") {
         hideResults();
     }
-
-    for (let x of [
-        "admin",
-        "guest",
-        "landing",
-        "error"
-    ]) {
-
-        $(x).classList.toggle(
-            "hidden",
-            x !== id
-        );
-
+    for (const x of ["admin", "guest", "landing", "error"]) {
+        $(x).classList.toggle("hidden", x !== id);
     }
 }
-
-// SALVAR SORTEIO
 
 function store() {
-
     try {
-
-        localStorage.setItem(
-            KEY,
-            JSON.stringify(data)
-        );
-
+        localStorage.setItem(KEY, JSON.stringify(data));
     } catch {
-
-        alert(
-            "Não foi possível salvar. Baixe o backup."
-        );
-
+        alert("Não foi possível salvar no navegador. Baixe o arquivo de backup.");
     }
 }
-
-// ENDEREÇO DO SITE
 
 function base() {
-
     try {
-
-        let u = new URL($("base").value);
-
-        if (
-            u.protocol !== "https:" &&
-            u.protocol !== "http:"
-        ) {
+        const u = new URL($("base").value);
+        if (u.protocol !== "https:" && u.protocol !== "http:") {
             return "";
         }
-
         u.hash = "";
-
         return u.href;
-
     } catch {
-
         return "";
-
     }
 }
 
-// MOSTRAR LINKS INDIVIDUAIS
-
-function render() {
-
-    if (!data) return;
+function renderLinks() {
+    if (!data || !Array.isArray(data.participants) || !Array.isArray(data.tokens)) {
+        return;
+    }
 
     hideResults();
-
-    $("draw").classList.add("hidden");
-
+    $("setupBox").classList.add("hidden");
     $("links").classList.remove("hidden");
-
+    $("drawnCount").textContent = String(data.participants.length);
     $("rows").replaceChildren();
 
-    let b = base();
-
+    const b = base();
     $("baseWarning").textContent = b
-        ? "Envie somente o link correspondente a cada participante."
-        : "Informe o endereço público do site.";
+        ? "Envie cada link somente para a pessoa correspondente."
+        : "Informe o endereço público do site para gerar os links.";
 
     data.tokens.forEach((t, i) => {
-
-        let r = document.createElement("div");
-
+        const person = data.participants[i];
+        const r = document.createElement("div");
         r.className = "line";
 
-        let s = document.createElement("strong");
-
-        s.textContent = N[i];
-
+        const s = document.createElement("strong");
+        s.textContent = person;
         r.append(s);
 
-        let c = document.createElement("button");
-
+        const c = document.createElement("button");
         c.textContent = "Copiar link";
-
         c.disabled = !b;
-
         c.className = "secondary";
-
         c.onclick = async () => {
-
             try {
-
-                await navigator.clipboard.writeText(
-                    b + "#r=" + t
-                );
-
-                $("toast").textContent =
-                    "Link de " + N[i] + " copiado!";
-
+                await navigator.clipboard.writeText(b + "#r=" + t);
+                $("toast").textContent = "Link de " + person + " copiado!";
             } catch {
-
-                window.prompt(
-                    "Copie o link:",
-                    b + "#r=" + t
-                );
-
+                window.prompt("Copie o link:", b + "#r=" + t);
             }
         };
-
         r.append(c);
 
         if (b) {
-
-            let a = document.createElement("a");
-
+            const a = document.createElement("a");
             a.className = "btn whatsapp";
-
             a.textContent = "WhatsApp";
 
-            let mensagem =
-                "🎄🎁 AMIGO SECRETO DAS DIVAS 2026 🎁🎄\n\n" +
-                "Olá, " + N[i] + "!\n\n" +
-                "O sorteio oficial foi realizado!\n\n" +
-                "📋 REGRAS:\n" +
-                "🎁 Valor mínimo do presente: R$ 50,00.\n" +
+            const mensagem =
+                "✨🎁 AMIGO SECRETO — ECC GRUPO UNIÃO EM CRISTO 🎁✨\n\n" +
+                "Olá, " + person + "!\n\n" +
+                "O sorteio da nossa confraternização foi realizado!\n" +
+                "📅 Data: 21 de dezembro às 19h\n\n" +
                 "🤫 Não conte quem você tirou.\n" +
-                "🔒 Não compartilhe seu link.\n" +
-                "❤️ Escolha o presente com carinho.\n\n" +
-                "Clique abaixo e descubra sua amiga secreta:\n\n" +
+                "🔒 Não compartilhe este link.\n" +
+                "❤️ Participe com alegria e comunhão.\n\n" +
+                "Clique no link abaixo para descobrir quem você tirou:\n\n" +
                 b + "#r=" + t +
                 "\n\nOrganização: Welison";
 
-            a.href =
-                "https://wa.me/?text=" +
-                encodeURIComponent(mensagem);
-
+            a.href = "https://wa.me/?text=" + encodeURIComponent(mensagem);
             a.target = "_blank";
-
             a.rel = "noopener noreferrer";
-
             r.append(a);
-
         }
 
         $("rows").append(r);
-
     });
 }
 
-// ABRIR TELA CORRESPONDENTE
-
 async function route() {
-
-    let h = location.hash;
+    const h = location.hash;
 
     if (h.startsWith("#r=")) {
-
         try {
-
-            let [n, a] = await read(h.slice(3));
-
-            $("hello").textContent =
-                "Olá, " + n + "!";
-
+            const [n, a] = await read(h.slice(3));
+            $("hello").textContent = "Olá, " + n + "!";
             $("who").textContent = a;
-
             $("answer").classList.add("hidden");
-
             $("reveal").classList.remove("hidden");
-
             $("prompt").classList.remove("hidden");
-
             $("gift").textContent = "🎁";
-
             show("guest");
-
         } catch {
-
             show("error");
-
         }
-
-    } else if (
-        h === "#organizar" ||
-        location.protocol === "file:"
-    ) {
-
+    } else if (h === "#organizar" || location.protocol === "file:") {
         show("admin");
-
     } else {
-
         show("landing");
-
     }
 }
 
-// EXIBIR PARTICIPANTES
+$("couplesInput").value = couples.map(([a, b]) => a + " & " + b).join("\n");
+renderCouplesPreview(couples);
 
-$("names").innerHTML = N.map(
-    n => '<div class="name">✓ ' + n + '</div>'
-).join("");
+$("couplesInput").oninput = () => {
+    const res = parseCouplesText($("couplesInput").value);
+    if (res.couples) {
+        $("countPreview").textContent = String(flattenCouples(res.couples).length);
+    }
+};
 
-// RECUPERAR SORTEIO ANTERIOR
+$("applyList").onclick = () => {
+    const res = parseCouplesText($("couplesInput").value);
+    if (res.error) {
+        $("listStatus").textContent = "⚠️ " + res.error;
+        return;
+    }
+    couples = res.couples;
+    renderCouplesPreview(couples);
+    $("listStatus").textContent =
+        "✅ " + couples.length + " casais (" + flattenCouples(couples).length + " participantes) conferidos.";
+};
 
 try {
-
-    data = JSON.parse(
-        localStorage.getItem(KEY) ||
-        localStorage.getItem(
-            "amigo-secreto-divas-2026-v3"
-        )
-    );
-
+    data = JSON.parse(localStorage.getItem(KEY));
 } catch {
-
     data = null;
+}
 
+if (data?.couples?.length >= 2) {
+    couples = data.couples.map(pair => [...pair]);
+    $("couplesInput").value = couples.map(([a, b]) => a + " & " + b).join("\n");
+    renderCouplesPreview(couples);
 }
 
 $("base").value =
@@ -828,320 +843,208 @@ $("base").value =
         : "");
 
 $("base").oninput = () => {
-
     if (data) {
-
         data.base = $("base").value;
-
         store();
-
-        render();
-
+        renderLinks();
     }
 };
 
-// REALIZAR SORTEIO OFICIAL
-
 $("draw").onclick = async () => {
+    const res = parseCouplesText($("couplesInput").value);
+    if (res.error) {
+        $("listStatus").textContent = "⚠️ " + res.error;
+        return;
+    }
+    couples = res.couples;
+    renderCouplesPreview(couples);
+
+    const participants = flattenCouples(couples);
 
     if (!confirm(
-        "Confirma o sorteio oficial das 8 Divas?"
+        "Confirma o sorteio oficial para os " + couples.length +
+        " casais (" + participants.length + " participantes) do ECC?"
     )) {
         return;
     }
 
     if (!crypto.subtle) {
-
-        alert("Acesse o site pelo endereço HTTPS.");
-
+        alert("Acesse o site pelo endereço HTTPS para gerar os links criptografados.");
         return;
-
     }
 
     $("draw").disabled = true;
-
     try {
-
-        let a = perm();
-
-        data = {
-
-            version: 3,
-
-            tokens: await Promise.all(
-                a.map((j, i) => make(i, j))
-            ),
-
-            base: $("base").value
-
-        };
-
-        store();
-
-        render();
-
-    } catch (e) {
-
-        alert(
-            "Não foi possível realizar o sorteio: " +
-            e.message
+        const order = drawWithoutSpouses(couples);
+        const tokens = await Promise.all(
+            order.map((j, i) => make(participants[i], participants[j]))
         );
-
+        data = {
+            version: 6,
+            couples: couples.map(pair => [...pair]),
+            participants,
+            tokens,
+            base: $("base").value
+        };
+        store();
+        renderLinks();
+    } catch (e) {
+        alert("Não foi possível realizar o sorteio: " + e.message);
     } finally {
-
         $("draw").disabled = false;
-
     }
 };
 
-// SALVAR BACKUP
-
 $("backup").onclick = () => {
-
-    let u = URL.createObjectURL(
-        new Blob(
-            [JSON.stringify(data)],
-            {type: "application/json"}
-        )
+    if (!data) return;
+    const u = URL.createObjectURL(
+        new Blob([JSON.stringify(data, null, 2)], { type: "application/json" })
     );
-
-    let a = document.createElement("a");
-
+    const a = document.createElement("a");
     a.href = u;
-
-    a.download = "backup-amigo-secreto-divas.json";
-
+    a.download = "backup-amigo-secreto-ecc-21dez.json";
     a.click();
-
-    setTimeout(
-        () => URL.revokeObjectURL(u),
-        1000
-    );
+    setTimeout(() => URL.revokeObjectURL(u), 1000);
 };
 
-// REINICIAR SORTEIO
-
 $("reset").onclick = () => {
-
     if (!confirm(
-        "ATENÇÃO! Os links anteriores continuarão " +
-        "funcionando. Descarte todos antes de criar " +
-        "outro sorteio. Deseja continuar?"
+        "ATENÇÃO! Os links já gerados continuam funcionando se alguém os tiver salvo. " +
+        "Deseja abrir a lista novamente para um novo sorteio?"
     )) {
         return;
     }
-
     hideResults();
-
     data = null;
-
     try {
-
         localStorage.removeItem(KEY);
-
-        localStorage.removeItem(
-            "amigo-secreto-divas-2026-v3"
-        );
-
     } catch {}
-
     $("links").classList.add("hidden");
-
-    $("draw").classList.remove("hidden");
+    $("setupBox").classList.remove("hidden");
+    $("toast").textContent = "";
 };
 
-// RESTAURAR BACKUP
-
 $("restore").onchange = async e => {
-
     try {
-
-        let d = JSON.parse(
-            await e.target.files[0].text()
-        );
-
+        const file = e.target.files[0];
+        if (!file) return;
+        const d = JSON.parse(await file.text());
         if (
-            d.version !== 3 ||
+            d.version !== 6 ||
+            !Array.isArray(d.couples) ||
+            !Array.isArray(d.participants) ||
             !Array.isArray(d.tokens) ||
-            d.tokens.length !== N.length
+            d.couples.length < 2 ||
+            d.tokens.length !== d.participants.length
         ) {
-            throw Error();
+            throw Error("Estrutura inválida");
         }
 
-        let p = await Promise.all(
-            d.tokens.map(read)
-        );
-
+        const p = await Promise.all(d.tokens.map(t => read(t, d.couples)));
         if (
-            p.some((x, i) => x[0] !== N[i]) ||
-            new Set(p.map(x => x[1])).size !== N.length
+            p.some((x, i) => x[0] !== d.participants[i]) ||
+            new Set(p.map(x => x[1])).size !== d.participants.length
         ) {
-            throw Error();
+            throw Error("Pares inválidos");
         }
 
         data = d;
-
-        $("base").value =
-            d.base || $("base").value;
-
+        couples = d.couples.map(pair => [...pair]);
+        $("couplesInput").value = couples.map(([a, b]) => a + " & " + b).join("\n");
+        renderCouplesPreview(couples);
+        $("base").value = d.base || $("base").value;
         store();
-
-        render();
-
+        renderLinks();
+        $("toast").textContent = "✅ Backup restaurado com sucesso!";
     } catch {
-
-        alert("Backup inválido.");
-
+        alert("Backup inválido ou incompatível.");
     }
-
     e.target.value = "";
 };
 
-// REVELAR RESULTADO INDIVIDUAL
-
 $("reveal").onclick = () => {
-
     $("reveal").classList.add("hidden");
-
     $("prompt").classList.add("hidden");
-
     $("answer").classList.remove("hidden");
-
     $("answer").classList.add("pop");
-
     $("gift").textContent = "🎉";
 };
 
-// ESCONDER RESULTADO INDIVIDUAL
-
 $("hide").onclick = () => {
-
     $("answer").classList.add("hidden");
-
     $("prompt").classList.remove("hidden");
-
     $("reveal").classList.remove("hidden");
-
     $("gift").textContent = "🎁";
 };
 
-// ESCONDER LISTA ADMINISTRATIVA
-
 function hideResults() {
-
     $("controlResults").classList.add("hidden");
-
     $("resultRows").replaceChildren();
-
     $("resultCheck").textContent = "";
-
-    $("toggleResults").textContent =
-        "🔒 Ver resultado completo";
+    $("toggleResults").textContent = "🔒 Ver resultado completo";
 }
 
-// MOSTRAR QUEM TIROU QUEM
-
 $("toggleResults").onclick = async () => {
-
-    if (
-        !$("controlResults")
-        .classList.contains("hidden")
-    ) {
-
+    if (!$("controlResults").classList.contains("hidden")) {
         hideResults();
-
         return;
-
     }
-
     if (!data) return;
 
     const current = data;
-
     $("toggleResults").disabled = true;
-
     try {
-
         const pairs = await Promise.all(
-            current.tokens.map(read)
+            current.tokens.map(t => read(t, current.couples))
         );
-
-        if (
-            data !== current ||
-            $("admin").classList.contains("hidden")
-        ) {
+        if (data !== current || $("admin").classList.contains("hidden")) {
             return;
         }
-
         if (
-            pairs.length !== N.length ||
-            pairs.some((p, i) => p[0] !== N[i]) ||
-            new Set(
-                pairs.map(p => p[1])
-            ).size !== N.length
+            pairs.length !== current.participants.length ||
+            pairs.some((p, i) => p[0] !== current.participants[i]) ||
+            new Set(pairs.map(p => p[1])).size !== current.participants.length
         ) {
             throw Error();
         }
 
         $("resultRows").replaceChildren();
-
         for (const [giver, receiver] of pairs) {
-
-            const row =
-                document.createElement("div");
-
+            const row = document.createElement("div");
             row.className = "line";
 
-            const a =
-                document.createElement("strong");
-
+            const a = document.createElement("strong");
             a.textContent = giver;
 
-            const b =
-                document.createElement("span");
-
+            const b = document.createElement("span");
             b.style.color = "#f5d89a";
-
             b.textContent = "→ " + receiver;
 
             row.append(a, b);
-
             $("resultRows").append(row);
-
         }
 
         $("resultCheck").textContent =
-            "✅ 8 participantes sorteadas. " +
-            "✅ Sem nomes repetidos. " +
-            "✅ Ninguém tirou a si mesma.";
+            "✅ " + pairs.length + " participantes sorteados. " +
+            "✅ Nenhum casal tirou a si mesmo. " +
+            "✅ Sem nomes repetidos.";
 
-        $("controlResults")
-            .classList.remove("hidden");
-
-        $("toggleResults").textContent =
-            "🔒 Esconder resultado completo";
-
+        $("controlResults").classList.remove("hidden");
+        $("toggleResults").textContent = "🔒 Esconder resultado completo";
     } catch {
-
-        alert(
-            "Não foi possível conferir o sorteio."
-        );
-
+        alert("Não foi possível conferir o sorteio.");
     } finally {
-
         $("toggleResults").disabled = false;
-
     }
 };
 
 window.addEventListener("hashchange", route);
 
-if (data?.tokens?.length === N.length) {
-    render();
+if (data?.tokens?.length >= 4 && data.tokens.length === data.participants?.length) {
+    renderLinks();
 }
 
 route();
-
 </script>
 
 </body>
